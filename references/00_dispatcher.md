@@ -57,11 +57,11 @@ Outputs per review: the variants the case-matrix row sets, each with a "why this
 * Auto-publishing replies.
 * Non-English reviews (passed back undrafted, [module 4 section 4.1](./module_4_hard_cases_and_compliance.md)).
 * Yelp, Facebook or Trustpilot replies ([`../FUTURE_PLATFORMS.md`](../FUTURE_PLATFORMS.md)).
-* Asking for reviews, or getting one removed: use [`../../kirby-local-seo/SKILL.md`](../../kirby-local-seo/SKILL.md) (kirby-local-seo Module 3 section 3.14, [module 12](../../kirby-local-seo/references/module_12_continuous_take_video_verification_and_sab_support.md)). Do not copy its scripts or SOPs here.
+* Asking for reviews, or getting one removed: use [`../../kirby-local-seo/SKILL.md`](../../kirby-local-seo/SKILL.md) (Module 3 section 3.14 and Module 12). Do not copy its scripts or SOPs here.
 
 ## Related skills
 
-* [`../../kirby-local-seo/SKILL.md`](../../kirby-local-seo/SKILL.md): review acquisition, defence and removal; owner-response compliance in [module 10](../../kirby-local-seo/references/module_10_report_owner_response_compliance_and_review_defense.md).
+* [`../../kirby-local-seo/SKILL.md`](../../kirby-local-seo/SKILL.md): review acquisition, defence and removal; owner-response compliance in Module 10.
 * [`../../kirby-seo-telemetry/SKILL.md`](../../kirby-seo-telemetry/SKILL.md): module 14 section 14.2 detects quarantined owner responses.
 * [`../../kirby-skills-writers-collection/kirby-persona-infj/SKILL.md`](../../kirby-skills-writers-collection/kirby-persona-infj/SKILL.md): optional source for the tone dial levels.
 * [`../../kirby-plr-skills/kirby-voice-dna-extractor/SKILL.md`](../../kirby-plr-skills/kirby-voice-dna-extractor/SKILL.md): optional source of `voice_dna.yaml`.
